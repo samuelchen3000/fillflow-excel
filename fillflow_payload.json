@@ -1,0 +1,485 @@
+{
+  "filepath": "employee_info_form.xlsx",
+  "title": "Employee Information Form",
+  "context": "Employee Information Form with sections: Employee Information Form, PERSONAL INFORMATION, ADDRESS INFORMATION, EMPLOYMENT DETAILS, EDUCATION, CERTIFICATIONS & LICENSES",
+  "fields": [
+    {
+      "selector": "B4",
+      "label": "First Name",
+      "type": "text",
+      "name": "first_name",
+      "required": true,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D4",
+      "label": "Middle Name",
+      "type": "text",
+      "name": "middle_name",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B5",
+      "label": "Last Name",
+      "type": "text",
+      "name": "last_name",
+      "required": true,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D5",
+      "label": "Preferred Name",
+      "type": "text",
+      "name": "preferred_name",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B6",
+      "label": "Date of Birth (MM/DD/YYYY)",
+      "type": "date",
+      "name": "date_of_birth",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D6",
+      "label": "Gender",
+      "type": "text",
+      "name": "gender",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B7",
+      "label": "Social Security Number",
+      "type": "text",
+      "name": "social_security_number",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D7",
+      "label": "Marital Status",
+      "type": "text",
+      "name": "marital_status",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B8",
+      "label": "Phone Number",
+      "type": "tel",
+      "name": "phone_number",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D8",
+      "label": "Emergency Contact Name",
+      "type": "text",
+      "name": "emergency_contact_name",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B9",
+      "label": "Email Address",
+      "type": "email",
+      "name": "email_address",
+      "required": true,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "D9",
+      "label": "Emergency Contact Phone",
+      "type": "tel",
+      "name": "emergency_contact_phone",
+      "required": false,
+      "section": "PERSONAL INFORMATION"
+    },
+    {
+      "selector": "B12",
+      "label": "Street Address",
+      "type": "textarea",
+      "name": "street_address",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "D12",
+      "label": "Apt / Suite / Unit",
+      "type": "text",
+      "name": "apt_suite_unit",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "B13",
+      "label": "City",
+      "type": "text",
+      "name": "city",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "D13",
+      "label": "State",
+      "type": "text",
+      "name": "state",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "B14",
+      "label": "ZIP Code",
+      "type": "text",
+      "name": "zip_code",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "D14",
+      "label": "Country",
+      "type": "text",
+      "name": "country",
+      "required": false,
+      "section": "ADDRESS INFORMATION"
+    },
+    {
+      "selector": "B17",
+      "label": "Position / Title",
+      "type": "text",
+      "name": "position_title",
+      "required": true,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "D17",
+      "label": "Department",
+      "type": "text",
+      "name": "department",
+      "required": false,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "B18",
+      "label": "Start Date (MM/DD/YYYY)",
+      "type": "date",
+      "name": "start_date",
+      "required": true,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "D18",
+      "label": "Manager Name",
+      "type": "text",
+      "name": "manager_name",
+      "required": false,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "B19",
+      "label": "Employment Type",
+      "type": "text",
+      "name": "employment_type",
+      "required": false,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "D19",
+      "label": "Work Location",
+      "type": "text",
+      "name": "work_location",
+      "required": false,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "B20",
+      "label": "Employee ID",
+      "type": "text",
+      "name": "employee_id",
+      "required": true,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "D20",
+      "label": "Annual Salary",
+      "type": "number",
+      "name": "annual_salary",
+      "required": false,
+      "section": "EMPLOYMENT DETAILS"
+    },
+    {
+      "selector": "A24",
+      "label": "Degree",
+      "type": "text",
+      "name": "degree_0",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 0
+    },
+    {
+      "selector": "B24",
+      "label": "Institution",
+      "type": "text",
+      "name": "institution_0",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 0
+    },
+    {
+      "selector": "C24",
+      "label": "Field of Study",
+      "type": "text",
+      "name": "field_of_study_0",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 0
+    },
+    {
+      "selector": "D24",
+      "label": "Graduation Year",
+      "type": "text",
+      "name": "graduation_year_0",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 0
+    },
+    {
+      "selector": "A25",
+      "label": "Degree",
+      "type": "text",
+      "name": "degree_1",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 1
+    },
+    {
+      "selector": "B25",
+      "label": "Institution",
+      "type": "text",
+      "name": "institution_1",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 1
+    },
+    {
+      "selector": "C25",
+      "label": "Field of Study",
+      "type": "text",
+      "name": "field_of_study_1",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 1
+    },
+    {
+      "selector": "D25",
+      "label": "Graduation Year",
+      "type": "text",
+      "name": "graduation_year_1",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 1
+    },
+    {
+      "selector": "A26",
+      "label": "Degree",
+      "type": "text",
+      "name": "degree_2",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 2
+    },
+    {
+      "selector": "B26",
+      "label": "Institution",
+      "type": "text",
+      "name": "institution_2",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 2
+    },
+    {
+      "selector": "C26",
+      "label": "Field of Study",
+      "type": "text",
+      "name": "field_of_study_2",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 2
+    },
+    {
+      "selector": "D26",
+      "label": "Graduation Year",
+      "type": "text",
+      "name": "graduation_year_2",
+      "required": false,
+      "group": "EDUCATION",
+      "row_index": 2
+    },
+    {
+      "selector": "A30",
+      "label": "Certification Name",
+      "type": "text",
+      "name": "certification_name_0",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 0
+    },
+    {
+      "selector": "B30",
+      "label": "Issuing Organization",
+      "type": "text",
+      "name": "issuing_organization_0",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 0
+    },
+    {
+      "selector": "C30",
+      "label": "Date Obtained",
+      "type": "date",
+      "name": "date_obtained_0",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 0
+    },
+    {
+      "selector": "D30",
+      "label": "Expiration Date",
+      "type": "date",
+      "name": "expiration_date_0",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 0
+    },
+    {
+      "selector": "A31",
+      "label": "Certification Name",
+      "type": "text",
+      "name": "certification_name_1",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 1
+    },
+    {
+      "selector": "B31",
+      "label": "Issuing Organization",
+      "type": "text",
+      "name": "issuing_organization_1",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 1
+    },
+    {
+      "selector": "C31",
+      "label": "Date Obtained",
+      "type": "date",
+      "name": "date_obtained_1",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 1
+    },
+    {
+      "selector": "D31",
+      "label": "Expiration Date",
+      "type": "date",
+      "name": "expiration_date_1",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 1
+    },
+    {
+      "selector": "A32",
+      "label": "Certification Name",
+      "type": "text",
+      "name": "certification_name_2",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 2
+    },
+    {
+      "selector": "B32",
+      "label": "Issuing Organization",
+      "type": "text",
+      "name": "issuing_organization_2",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 2
+    },
+    {
+      "selector": "C32",
+      "label": "Date Obtained",
+      "type": "date",
+      "name": "date_obtained_2",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 2
+    },
+    {
+      "selector": "D32",
+      "label": "Expiration Date",
+      "type": "date",
+      "name": "expiration_date_2",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 2
+    },
+    {
+      "selector": "A33",
+      "label": "Certification Name",
+      "type": "text",
+      "name": "certification_name_3",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 3
+    },
+    {
+      "selector": "B33",
+      "label": "Issuing Organization",
+      "type": "text",
+      "name": "issuing_organization_3",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 3
+    },
+    {
+      "selector": "C33",
+      "label": "Date Obtained",
+      "type": "date",
+      "name": "date_obtained_3",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 3
+    },
+    {
+      "selector": "D33",
+      "label": "Expiration Date",
+      "type": "date",
+      "name": "expiration_date_3",
+      "required": false,
+      "group": "CERTIFICATIONS & LICENSES",
+      "row_index": 3
+    },
+    {
+      "selector": "C36",
+      "label": "Employee Signature:",
+      "type": "text",
+      "name": "employee_signature",
+      "required": false,
+      "section": "CERTIFICATIONS & LICENSES"
+    },
+    {
+      "selector": "C37",
+      "label": "Date:",
+      "type": "date",
+      "name": "date",
+      "required": false,
+      "section": "CERTIFICATIONS & LICENSES"
+    }
+  ],
+  "max_retries": 2,
+  "relevant_files": null
+}
